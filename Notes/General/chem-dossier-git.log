@@ -1,0 +1,13 @@
+c274fa4 - 2026-11-16 - Toran Roy : Update compound dossier skill and handoff documentation
+c908056 - 2026-10-08 - Toran Roy : fix(pdf): align PDF layout to reference format, segregate patent tiers, and populate bioactivity/persona tables
+04b6082 - 2026-10-08 - Toran Roy : feat(dossier): add publication-grade PDF exporter, skill orchestration, and corpus builder
+021a61a - 2026-09-23 - madhura : feat(dossier): grounding audit, physicochemical fields, Persona Comparison, 4 new v4 dossiers (Decisions 7-13)
+b22a5fb - 2026-09-22 - madhura : feat(dossier): compose per-compound section summaries from grounded data
+8502bb8 - 2026-09-10 - madhura : docs(handoff): update handoff.md for GitHub issue #4 remediation session
+94a67eb - 2026-09-10 - madhura : fix(dossier): populate Ritonavir's real RxNav dose-form landscape
+971ffc4 - 2026-09-10 - madhura : feat(dossier): add Semaglutide v3 dossier and real HTML exporter
+84844cb - 2026-09-10 - madhura : fix(dossier): close data asymmetry gaps, distinguish empty from unresearched
+9b1dea8 - 2026-09-10 - madhura : fix(dossier): correct fabricated bioactivity IDs, dedupe FTO schema
+046cef9 - 2026-09-10 - madhura : feat(rxnav): add RxNorm dose-form and route-of-administration source
+45f649c - 2026-09-10 - madhura : docs: add ritonavir RxNorm dose-form profile reference
+7597612 - 2026-09-08 - Avilasha Annanya : docs(handoff): update handoff.md summarizing compound dossier skill building process
