@@ -1,0 +1,7 @@
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+.coverage
+content/denylist.txt

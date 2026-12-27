@@ -1,0 +1,138 @@
+id,title,url,publisher,published,read,kind,tier,seen_via
+S1,"Internal LNP use-case sheet (Drive; sheets: use cases, formulations, market-research notes, next steps)",https://docs.google.com/spreadsheets/d/1O5qxtkwP3urT6lWAJyQSbfLUN4KQ6npsh610vJ--1mQ,Aganitha comp chem team,2026-12-03,2026-12-24,internal,T1,
+S2,ML Models in LNP space (Drive sheet),https://docs.google.com/spreadsheets/d/1ySt3y57nQzzDMmK-zlXYN7GLJJorOadAsTMt1qmhd9M,Aganitha comp chem team,2025-01-05,2026-12-24,internal,T1,
+S3,LNPs: challenges and opportunities (Drive slides),https://docs.google.com/presentation/d/1GMtBdld2ntVzyxVc8UfNkqP7tdu1MEMLuUr2GvkKUKs,Aganitha comp chem team,2025-03-25,2026-12-24,internal,T1,
+S4,LNP-ATLAS based encapsulation efficiency prediction (Drive slides),https://docs.google.com/presentation/d/1oFEjQluVDIA1Tue-pQkCVHRt2FLhrXsmL9FswW3AkpM,Aganitha comp chem team,2026-08-21,2026-12-24,internal,T1,
+S5,"Integrated computational pipeline for oxidative vulnerability and adduct formation (Drive document, a proposal)",https://docs.google.com/document/d/12Qz_aN7Ve5-oSdeWO78SgwuPtm-krGWaXbRNthg092E,Aganitha comp chem team,2026-05-18,2026-12-24,internal,T1,
+S6,All-atom siRNA encapsulation protocol (Drive document),https://docs.google.com/document/d/17qOtYzcWNyC2DuPOO2u-N2iwFtwrRWNQkM7hvojmSRw,Aganitha comp chem team,2026-04-16,2026-12-24,internal,T1,
+S7,"Offering registry entry: LNP engineering (also quotes the team site draft of 2026-10-27, unapproved)",assets/offerings/registry/lipid-nanoparticle-design.md in the bd-work repository,Aganitha BD,2026-09-01,2026-12-24,internal,T1,
+S8,"Targeted LNP Patent Table v4 (science lead's working note: 16 families read in full text)",https://github.com/madhura010/madhura-test-repo/blob/main/Notes/LNP/Targeted%20LNP%20Patent%20Table_v4.html,Aganitha science lead,,2026-12-27,internal,T1,
+P1,LiON: AI-guided design of lipid nanoparticles for pulmonary gene therapy,https://www.nature.com/articles/s41587-024-02490-y,Nature Biotechnology,,,reported,T0,G14
+P2,TransLNP: data-balanced transformer for ionizable LNP screening in mRNA delivery,https://academic.oup.com/bib/article/25/3/bbae186/7658017,Briefings in Bioinformatics,2024-04-25,2026-12-24,primary,T0,G15
+P3,LUMI-lab: foundation-model-driven autonomous platform for ionizable lipid discovery (abstract read),https://www.biorxiv.org/content/10.1101/2025.02.14.638383v1,bioRxiv preprint,2025-02-16,2026-12-24,reported,T0,G17
+P4,AGILE: deep-learning approach to accelerate LNP development for mRNA delivery,https://www.nature.com/articles/s41467-024-50619-z,Nature Communications,,,reported,T0,S2
+P5,AI-driven rational design of ionizable lipids for mRNA delivery,https://www.nature.com/articles/s41467-024-55072-6,Nature Communications,,,reported,T0,S2
+P6,A deep generative model for the design of synthesizable ionizable lipids (workshop preprint; abstract read),https://arxiv.org/html/2412.00928,arXiv preprint,2024-12-01,2026-12-24,reported,T0,G2
+P7,Buffer optimization of siRNA-lipid nanoparticles mitigates lipid oxidation and RNA-lipid adduct formation,https://pmc.ncbi.nlm.nih.gov/articles/PMC12462517/,PubMed Central,2025-09-25,2026-12-24,primary,T0,S5
+P8,Controlling payload heterogeneity in lipid nanoparticles for RNA-based therapeutics,https://pmc.ncbi.nlm.nih.gov/articles/PMC13060554/,PubMed Central,2026-01-16,2026-12-24,primary,T0,S5
+P9,FORM-LNP: platform for predictive modelling of RNA-loaded LNPs,https://sites.google.com/view/formlnp,Project site,,,reported,T0,G29
+P10,Martini 3 ionizable lipids repository and case studies,https://github.com/Martini-Force-Field-Initiative/M3_Ionizable_Lipids,Martini Force Field Initiative,,,reported,T0,G4
+P11,mRNA lipid nanoparticle phase transition,https://www.sciencedirect.com/science/article/pii/S000634952200697X,Biophysical Journal,,,reported,T0,G27
+P12,Lipid shape and packing are key for optimal design of pH-sensitive mRNA LNPs,https://www.pnas.org/doi/10.1073/pnas.2311700120,PNAS,,,reported,T0,S5
+P13,The importance of apparent pKa in the development of nanoparticles encapsulating siRNA and mRNA,https://pmc.ncbi.nlm.nih.gov/articles/PMC8148296/,PubMed Central,,,reported,T0,G19
+P14,Theoretical estimate of the effective pKa of titratable lipids using continuum electrostatics,https://www.biorxiv.org/content/10.64898/2026.04.06.716676v1.full.pdf,bioRxiv preprint,,,reported,T0,G86
+P15,LNPDB: database of lipid nanoparticle formulations,https://www.nature.com/articles/s41467-026-68818-1,Nature Communications,,,reported,T0,G65
+P16,LNP Atlas data descriptor,https://www.nature.com/articles/s41597-025-06456-w,Scientific Data,,,reported,T0,G65
+P17,Toward understanding lipid reorganization in RNA lipid nanoparticles in acidic environments,https://www.pnas.org/doi/10.1073/pnas.2404555121,PNAS,,,reported,T0,G72
+P18,Combining SAXS analysis and MD simulation to determine structure and hydration of ionizable lipid hexagonal phases,https://pubs.rsc.org/en/content/articlehtml/2025/sm/d5sm00666j,Soft Matter,,,reported,T0,G59
+P19,Machine learning for the prediction of size and encapsulation efficiency of mRNA-loaded LNPs following a post-encapsulation approach,https://pubs.acs.org/doi/10.1021/acsabm.5c01883,ACS Applied Bio Materials,,,reported,T0,G77
+P20,Optimizing lipid nanoparticles for delivery in primates,https://pubmed.ncbi.nlm.nih.gov/36972555/,PubMed,,,reported,T0,G93
+P21,Immunogenicity of lipid nanoparticles and its impact on the efficacy of mRNA vaccines and therapeutics,https://www.nature.com/articles/s12276-023-01086-x,Experimental and Molecular Medicine,,,reported,T0,G56
+P22,Molecular dynamics simulation of lipid nanoparticles encapsulating mRNA,https://pmc.ncbi.nlm.nih.gov/articles/PMC11433737/,PubMed Central,,,reported,T0,S5
+P23,"Machine learning-driven optimization of mRNA-LNP vaccine quality with XGBoost, Bayesian and ensemble approaches",https://www.sciencedirect.com/science/article/pii/S2095177924000935,Science Direct,,,reported,T0,G8
+P24,Martini Mapper: automated fragment-based mapping for Martini 3 coarse-grained models,https://doi.org/10.1021/acs.jcim.5c02903,Journal of Chemical Information and Modeling,,,reported,T0,G80
+P25,Machine learning-driven QSAR for pKa prediction of ionizable lipids,https://www.mdpi.com/1422-0067/27/9/4075,International Journal of Molecular Sciences,2026-05-01,2026-12-24,primary,T0,G94
+P26,The effect of ethanol on LNP stabilization from a molecular dynamics perspective,https://www.mdpi.com/1420-3049/28/12/4836,Molecules,,,reported,T0,G62
+P27,Surface functionalization of lipid nanoparticles (review),https://pmc.ncbi.nlm.nih.gov/articles/PMC10951480/,PubMed Central,,,reported,T0,G7
+P28,Lipid nanoparticles functionalized with antibodies for anticancer drug therapy,https://pmc.ncbi.nlm.nih.gov/articles/PMC9864942/,PubMed Central,,,reported,T0,G7
+P29,Resolving the mRNA encapsulation-release trade-off via compensatory forces in engineered ionizable lipids,https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202512235,Advanced Materials,,,reported,T0,G77
+P30,PEGylated lipids in lipid nanoparticle delivery dynamics and therapeutic innovation,https://pmc.ncbi.nlm.nih.gov/articles/PMC12580994/,PubMed Central,,,reported,T0,G90
+P31,From in vitro to in vivo: the dominant role of PEG-lipids in LNP performance,https://strathprints.strath.ac.uk/92720/7/Borah-etal-EJPB-2025-the-dominant-role-of-PEG-lipids-in-LNP-performance.pdf,Strathprints (EJPB 2025),,,reported,T0,G90
+P32,A lipid atlas of the human kidney,https://www.science.org/doi/10.1126/sciadv.adu3730,Science Advances,,,reported,T0,G57
+P33,Membrane-fusion assay for faster LNP screening with Martini,https://chemrxiv.org/engage/chemrxiv/article-details/677583c76dde43c908ffe86b,ChemRxiv preprint,,,reported,T0,G5
+P34,Coarse-grained simulations of lipid nanodroplets and endosomal membranes: fusion mechanisms,https://pmc.ncbi.nlm.nih.gov/articles/PMC12732718/,PubMed Central,,,reported,T0,S5
+P35,Fine-scale structural information substantially improves mRNA therapeutic stability prediction,https://doi.org/10.1016/j.omtn.2026.102960,Molecular Therapy: Nucleic Acids,,,reported,T0,G103
+P36,Payload distribution and capacity of mRNA lipid nanoparticles,https://pmc.ncbi.nlm.nih.gov/articles/PMC9508184/,PubMed Central,,,reported,T0,G72
+G1,"aganitha/LNP issue #1: LNPs: What, why and how?",https://github.com/aganitha/LNP/issues/1,Aganitha comp chem team (private repository),2026-03-02,2026-12-24,internal,T1,
+G2,aganitha/LNP issue #2: Datasets for LNP design,https://github.com/aganitha/LNP/issues/2,Aganitha comp chem team (private repository),2026-02-21,2026-12-24,internal,T1,
+G4,aganitha/LNP issue #4: MARTINI-CG docker image set-up for LNP simulations,https://github.com/aganitha/LNP/issues/4,Aganitha comp chem team (private repository),2026-02-21,2026-12-24,internal,T1,
+G5,aganitha/LNP issue #5: Fusion assays using MARTINI,https://github.com/aganitha/LNP/issues/5,Aganitha comp chem team (private repository),2026-01-02,2026-12-24,internal,T1,
+G7,aganitha/LNP issue #7: Surface functionalization of LNPs,https://github.com/aganitha/LNP/issues/7,Aganitha comp chem team (private repository),2026-01-02,2026-12-24,internal,T1,
+G8,aganitha/LNP issue #8: AI/ML models in LNP formulation development,https://github.com/aganitha/LNP/issues/8,Aganitha comp chem team (private repository),2026-01-02,2026-12-24,internal,T1,
+G12,aganitha/LNP issue #12: Understanding LNP polydispersity,https://github.com/aganitha/LNP/issues/12,Aganitha comp chem team (private repository),2025-12-30,2026-12-24,internal,T1,
+G13,aganitha/LNP issue #13: What is LNP Transfection Efficiency?,https://github.com/aganitha/LNP/issues/13,Aganitha comp chem team (private repository),2025-12-30,2026-12-24,internal,T1,
+G14,aganitha/LNP issue #14: LiON for Ionizable lipid library screening,https://github.com/aganitha/LNP/issues/14,Aganitha comp chem team (private repository),2025-11-27,2026-12-24,internal,T1,
+G15,aganitha/LNP issue #15: TransLNP Model,https://github.com/aganitha/LNP/issues/15,Aganitha comp chem team (private repository),2026-07-10,2026-12-24,internal,T1,
+G17,aganitha/LNP issue #17: LUMI-lab model,https://github.com/aganitha/LNP/issues/17,Aganitha comp chem team (private repository),2025-11-27,2026-12-24,internal,T1,
+G18,aganitha/LNP issue #18: Ionizable lipid synthesis: Reactions and mechanisms,https://github.com/aganitha/LNP/issues/18,Aganitha comp chem team (private repository),2025-11-07,2026-12-24,internal,T1,
+G19,aganitha/LNP issue #19: pKa calculations: Ionizable lipids,https://github.com/aganitha/LNP/issues/19,Aganitha comp chem team (private repository),2026-07-20,2026-12-24,internal,T1,
+G20,aganitha/LNP issue #20: EDA on lipids,https://github.com/aganitha/LNP/issues/20,Aganitha comp chem team (private repository),2025-11-27,2026-12-24,internal,T1,
+G21,aganitha/LNP issue #21: Simulation of full LNP particle: Pre-built LNP,https://github.com/aganitha/LNP/issues/21,Aganitha comp chem team (private repository),2026-06-15,2026-12-24,internal,T1,
+G22,aganitha/LNP issue #22: Docker image: Error encountered in bleblnp image,https://github.com/aganitha/LNP/issues/22,Aganitha comp chem team (private repository),2025-08-20,2026-12-24,internal,T1,
+G23,aganitha/LNP issue #23: siRNA modelling and parameterisation for LNPs,https://github.com/aganitha/LNP/issues/23,Aganitha comp chem team (private repository),2026-02-21,2026-12-24,internal,T1,
+G25,aganitha/LNP issue #25: Simulation of full LNP particle: Pre-built LNP part 2,https://github.com/aganitha/LNP/issues/25,Aganitha comp chem team (private repository),2026-02-21,2026-12-24,internal,T1,
+G26,aganitha/LNP issue #26: Simulation of full LNP particle: Pre-built LNP part 2 -Trial2,https://github.com/aganitha/LNP/issues/26,Aganitha comp chem team (private repository),2026-03-04,2026-12-24,internal,T1,
+G27,aganitha/LNP issue #27: AA: All-atom simulation studies on LNPs,https://github.com/aganitha/LNP/issues/27,Aganitha comp chem team (private repository),2026-05-26,2026-12-24,internal,T1,
+G29,aganitha/LNP issue #29: Polydispersity of LNPs,https://github.com/aganitha/LNP/issues/29,Aganitha comp chem team (private repository),2026-08-04,2026-12-24,internal,T1,
+G30,aganitha/LNP issue #30: AA: Lipid parameterisation,https://github.com/aganitha/LNP/issues/30,Aganitha comp chem team (private repository),2025-11-03,2026-12-24,internal,T1,
+G35,aganitha/LNP issue #35: CG: Lipid parameterisation,https://github.com/aganitha/LNP/issues/35,Aganitha comp chem team (private repository),2026-07-08,2026-12-24,internal,T1,
+G37,aganitha/LNP issue #37: AutoMartini_M3 and cg_param_m3 - CG Lipid Bead selection,https://github.com/aganitha/LNP/issues/37,Aganitha comp chem team (private repository),2026-06-24,2026-12-24,internal,T1,
+G38,aganitha/LNP issue #38: AA Lipid parameterisation: More literature,https://github.com/aganitha/LNP/issues/38,Aganitha comp chem team (private repository),2026-05-12,2026-12-24,internal,T1,
+G39,aganitha/LNP issue #39: CG Lipid parameter optimization workflow - SwarmCG,https://github.com/aganitha/LNP/issues/39,Aganitha comp chem team (private repository),2026-02-21,2026-12-24,internal,T1,
+G40,aganitha/LNP issue #40: AA simulations: exploration using siRNA and mRNA,https://github.com/aganitha/LNP/issues/40,Aganitha comp chem team (private repository),2026-05-20,2026-12-24,internal,T1,
+G41,aganitha/LNP issue #41: CG: PEGylated lipid CG parameterization,https://github.com/aganitha/LNP/issues/41,Aganitha comp chem team (private repository),2026-02-21,2026-12-24,internal,T1,
+G43,aganitha/LNP issue #43: AA: Layerised packing of components,https://github.com/aganitha/LNP/issues/43,Aganitha comp chem team (private repository),2026-06-05,2026-12-24,internal,T1,
+G45,aganitha/LNP issue #45: AA PEG parameterisation: DMPE PEG parameterisation for MC3 simulations,https://github.com/aganitha/LNP/issues/45,Aganitha comp chem team (private repository),2026-05-20,2026-12-24,internal,T1,
+G46,aganitha/LNP issue #46: SwarmCG - Bilayer trials - CG Lipid Parameterization,https://github.com/aganitha/LNP/issues/46,Aganitha comp chem team (private repository),2026-05-15,2026-12-24,internal,T1,
+G49,aganitha/LNP issue #49: List of Analyses & references,https://github.com/aganitha/LNP/issues/49,Aganitha comp chem team (private repository),2026-06-29,2026-12-24,internal,T1,
+G50,aganitha/LNP issue #50: SwarmCG - SM102,https://github.com/aganitha/LNP/issues/50,Aganitha comp chem team (private repository),2026-06-24,2026-12-24,internal,T1,
+G51,aganitha/LNP issue #51: CG: CG Self-Assembly - FULL LNP,https://github.com/aganitha/LNP/issues/51,Aganitha comp chem team (private repository),2026-05-15,2026-12-24,internal,T1,
+G52,aganitha/LNP issue #52: LNP morphology : experimental reports,https://github.com/aganitha/LNP/issues/52,Aganitha comp chem team (private repository),2026-06-29,2026-12-24,internal,T1,
+G56,aganitha/LNP issue #56: LNP Immunogenicity,https://github.com/aganitha/LNP/issues/56,Aganitha comp chem team (private repository),2026-05-04,2026-12-24,internal,T1,
+G57,aganitha/LNP issue #57: Cell / Tissue specific membrane lipid compositions,https://github.com/aganitha/LNP/issues/57,Aganitha comp chem team (private repository),2026-07-23,2026-12-24,internal,T1,
+G58,aganitha/LNP issue #58: Membrane properties Literature Survey,https://github.com/aganitha/LNP/issues/58,Aganitha comp chem team (private repository),2026-02-17,2026-12-24,internal,T1,
+G59,aganitha/LNP issue #59: Water content in LNP formulations: MD and experimental insights from literature,https://github.com/aganitha/LNP/issues/59,Aganitha comp chem team (private repository),2026-03-06,2026-12-24,internal,T1,
+G62,aganitha/LNP issue #62: Effect of Ethanol and buffer on LNP self-assembly and stability,https://github.com/aganitha/LNP/issues/62,Aganitha comp chem team (private repository),2026-05-26,2026-12-24,internal,T1,
+G63,aganitha/LNP issue #63: CG Self-assembly: Random initialisation (310 K and 280 K),https://github.com/aganitha/LNP/issues/63,Aganitha comp chem team (private repository),2026-05-26,2026-12-24,internal,T1,
+G65,aganitha/LNP issue #65: DB for Ionizable Lipids,https://github.com/aganitha/LNP/issues/65,Aganitha comp chem team (private repository),2026-05-07,2026-12-24,internal,T1,
+G66,aganitha/LNP issue #66: CG: Water + Ethanol packing trials (310 K and 280 K),https://github.com/aganitha/LNP/issues/66,Aganitha comp chem team (private repository),2026-06-17,2026-12-24,internal,T1,
+G67,aganitha/LNP issue #67: CG Full LNP: Radial and Random deprotonation (Percentage wise),https://github.com/aganitha/LNP/issues/67,Aganitha comp chem team (private repository),2026-06-24,2026-12-24,internal,T1,
+G69,aganitha/LNP issue #69: CG: implementing SwarmCG for ILs,https://github.com/aganitha/LNP/issues/69,Aganitha comp chem team (private repository),2026-05-15,2026-12-24,internal,T1,
+G70,aganitha/LNP issue #70: CG Full-LNP: Radial deprotonation,https://github.com/aganitha/LNP/issues/70,Aganitha comp chem team (private repository),2026-06-17,2026-12-24,internal,T1,
+G71,aganitha/LNP issue #71: CG Self-assembly: Analyses (1/3),https://github.com/aganitha/LNP/issues/71,Aganitha comp chem team (private repository),2026-09-24,2026-12-24,internal,T1,
+G72,aganitha/LNP issue #72: Understanding excess lipid context and composition: LNP Blebs,https://github.com/aganitha/LNP/issues/72,Aganitha comp chem team (private repository),2026-05-15,2026-12-24,internal,T1,
+G77,aganitha/LNP issue #77: Encapsulation Efficiency : Approaches,https://github.com/aganitha/LNP/issues/77,Aganitha comp chem team (private repository),2026-06-11,2026-12-24,internal,T1,
+G79,aganitha/LNP issue #79: CG Self-assembly: Analyses (3/3),https://github.com/aganitha/LNP/issues/79,Aganitha comp chem team (private repository),2026-09-25,2026-12-24,internal,T1,
+G80,aganitha/LNP issue #80: Martini mapper,https://github.com/aganitha/LNP/issues/80,Aganitha comp chem team (private repository),2026-07-29,2026-12-24,internal,T1,
+G82,aganitha/LNP issue #82: Improving speed of water fraction calculations,https://github.com/aganitha/LNP/issues/82,Aganitha comp chem team (private repository),2026-06-09,2026-12-24,internal,T1,
+G85,aganitha/LNP issue #85: Modelling the cluster growth kinetics: 50 ps sampling,https://github.com/aganitha/LNP/issues/85,Aganitha comp chem team (private repository),2026-07-30,2026-12-24,internal,T1,
+G86,aganitha/LNP issue #86: pKa of titratable lipids,https://github.com/aganitha/LNP/issues/86,Aganitha comp chem team (private repository),2026-07-21,2026-12-24,internal,T1,
+G87,aganitha/LNP issue #87: Lipid - RNA adduct formation,https://github.com/aganitha/LNP/issues/87,Aganitha comp chem team (private repository),2026-07-07,2026-12-24,internal,T1,
+G89,aganitha/LNP issue #89: Predicting the stable pH range for a given LNP/IL,https://github.com/aganitha/LNP/issues/89,Aganitha comp chem team (private repository),2026-06-17,2026-12-24,internal,T1,
+G90,aganitha/LNP issue #90: PEGylated lipids: Impact on LNP growth,https://github.com/aganitha/LNP/issues/90,Aganitha comp chem team (private repository),2026-06-17,2026-12-24,internal,T1,
+G91,aganitha/LNP issue #91: 310 K | w+etoh ethanol removal and deprotonation,https://github.com/aganitha/LNP/issues/91,Aganitha comp chem team (private repository),2026-09-25,2026-12-24,internal,T1,
+G92,aganitha/LNP issue #92: 280 K | w+etoh ethanol removal and deprotonation,https://github.com/aganitha/LNP/issues/92,Aganitha comp chem team (private repository),2026-09-25,2026-12-24,internal,T1,
+G93,aganitha/LNP issue #93: LNPs in NHP | Why and when?,https://github.com/aganitha/LNP/issues/93,Aganitha comp chem team (private repository),2026-06-29,2026-12-24,internal,T1,
+G94,aganitha/LNP issue #94: Testing ML model for pKa prediction of ILs,https://github.com/aganitha/LNP/issues/94,Aganitha comp chem team (private repository),2026-07-13,2026-12-24,internal,T1,
+G95,aganitha/LNP issue #95: AA self assembly with random packing of lipids,https://github.com/aganitha/LNP/issues/95,Aganitha comp chem team (private repository),2026-09-17,2026-12-24,internal,T1,
+G96,aganitha/LNP issue #96: LNPs: Tool migration,https://github.com/aganitha/LNP/issues/96,Aganitha comp chem team (private repository),2026-10-07,2026-12-24,internal,T1,
+G97,aganitha/LNP issue #97: Expanding M3Mapper library using LLM,https://github.com/aganitha/LNP/issues/97,Aganitha comp chem team (private repository),2026-07-24,2026-12-24,internal,T1,
+G98,aganitha/LNP issue #98: cg_param_M3 testing,https://github.com/aganitha/LNP/issues/98,Aganitha comp chem team (private repository),2026-07-29,2026-12-24,internal,T1,
+G99,aganitha/LNP issue #99: Code sharing / delivery plan,https://github.com/aganitha/LNP/issues/99,Aganitha comp chem team (private repository),2026-09-07,2026-12-24,internal,T1,
+G100,aganitha/LNP issue #100: [DevOps] Set up containerised run of CG LNP self-assembly pipeline,https://github.com/aganitha/LNP/issues/100,Aganitha comp chem team (private repository),2026-09-15,2026-12-24,internal,T1,
+G101,aganitha/LNP issue #101: Internal automation pipelines (AA) - testing and tracking,https://github.com/aganitha/LNP/issues/101,Aganitha comp chem team (private repository),2026-09-15,2026-12-24,internal,T1,
+G102,aganitha/LNP issue #102: CG Simulation Pipeline Testing (for client),https://github.com/aganitha/LNP/issues/102,Aganitha comp chem team (private repository),2026-10-05,2026-12-24,internal,T1,
+G103,aganitha/LNP issue #103: saRNA: modeling and delivery - challenges and more,https://github.com/aganitha/LNP/issues/103,Aganitha comp chem team (private repository),2026-11-05,2026-12-24,internal,T1,
+P37,Lipid nanoparticle market size to reach $1.54 billion by 2030 (press release summary),https://www.grandviewresearch.com/press-release/global-lipid-nanoparticle-market,Grand View Research,2025-04,2026-12-24,primary,T0,web search 2026-12-24
+P38,Lipid nanoparticle raw materials market to reach $329.2 million by 2030 (press release summary),https://www.grandviewresearch.com/press-release/global-lipid-nanoparticle-raw-materials-market,Grand View Research,2024-03,2026-12-24,primary,T0,web search 2026-12-24
+P39,Lipid nanoparticles market worth $395.0 million by 2031 (raw materials and services),https://www.marketsandmarkets.com/Market-Reports/lipid-nanoparticles-market-70136984.html,MarketsandMarkets,,,reported,T0,web search 2026-12-24
+P40,"Navigating the complex LNP IP landscape (IPKat, Rose Hughes)",https://groups.google.com/g/ipkat_readers/c/riOl2GojB3o,IPKat,2026-05-06,2026-12-24,primary,T0,web search 2026-12-24
+P41,Genevant and Arbutus announce global settlement with Moderna (press release),https://www.nasdaq.com/press-release/genevant-sciences-and-arbutus-biopharma-announce-225-billion-global-settlement,Nasdaq (company release),2026-03,,reported,T0,web search 2026-12-24
+P42,"Moderna settles with Genevant and Arbutus, ending LNP patent dispute",https://ipwatchdog.com/2026/03/04/moderna-settles-genevant-arbutus-ending-lnp-patent-dispute/,IPWatchdog,2026-03-04,,reported,T0,web search 2026-12-24
+P44,"US 8,058,069 B2: Lipid formulations for nucleic acid delivery",https://patents.google.com/patent/US8058069B2/en,Google Patents,2011-11-15,2026-12-24,primary,T0,web search 2026-12-24
+P45,"US 9,364,435 B2: Lipid formulations for nucleic acid delivery",https://patents.google.com/patent/US9364435B2/en,Google Patents,2016-06-14,2026-12-24,primary,T0,web search 2026-12-24
+P46,WO 2010/054401 A1: Novel lipids and compositions for the delivery of therapeutics,https://patents.google.com/patent/WO2010054401A1/en,Google Patents,2010-05-14,2026-12-24,primary,T0,web search 2026-12-24
+P47,WO 2017/049245 A2: Compounds and compositions for intracellular delivery of therapeutic agents,https://patents.google.com/patent/WO2017049245A2/en,Google Patents,2017-03-23,2026-12-24,primary,T0,web search 2026-12-24
+P48,WO 2017/075531 A1: Novel lipids and lipid nanoparticle formulations for delivery of nucleic acids,https://patents.google.com/patent/WO2017075531A1/en,Google Patents,2017-05-04,2026-12-24,primary,T0,web search 2026-12-24
+P49,WO 2015/199952 A1: Novel lipids and lipid nanoparticle formulations for delivery of nucleic acids,https://patents.google.com/patent/WO2015199952A1/en,Google Patents,2015-12-30,2026-12-24,primary,T0,web search 2026-12-24
+P50,Parenteral drug delivery CDMO: lipids (LNP offering),https://www.evonik.com/en/applications/application_1993585.html,Evonik,,,reported,T0,web search 2026-12-24
+P51,CordenPharma partners with Certest to develop ionizable lipids for LNP formulations,https://biopharminternational.com/view/cordenpharma-partners-with-certest-to-develop-ionizable-lipids-for-lnp-formulations,BioPharm International,2024-06-11,2026-12-24,primary,T0,web search 2026-12-24
+P52,Delivery platforms for in vivo CAR-T engineering (review),https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1841160/full,Frontiers in Immunology,2026-08-04,,reported,T0,web search 2026-12-24
+P53,NOF Corporation: GMP lipids and activated PEGs for drug delivery,https://informaconnect.com/rna-leaders-usa/sponsors/nof-corporation,Informa Connect (supplier profile),,,reported,T0,web search 2026-12-24
+P54,Ionizable cationic lipids from R&D to GMP,https://cdn2.caymanchem.com/cdn/cms/caymanchem/LiteratureCMS/Ionizable%20Cationic%20Lipids%20from%20RND%20to%20GMP.pdf,Cayman Chemical,,,reported,T0,web search 2026-12-24
+P55,Hopewell Therapeutics sublicenses tissue-targeting LNP technology for cancer vaccine development,https://www.indianpharmapost.com/news/lite/hopewell-therapeutics-sublicenses-breakthrough-lnp-technology-to-foxcroft-for-cancer-vaccine-development-19309,Indian Pharma Post,2026-03,,reported,T0,web search 2026-12-24
+P56,Three targeted delivery deals: what CMC teams should watch,https://www.pharmtech.com/view/three-targeted-delivery-deals-what-cmc-teams-should-watch,Pharmaceutical Technology,2026-10-19,,reported,T0,web search 2026-12-24
+P57,Acuitas highlights in vivo CAR T cell engineering and ionizable lipid quality attributes at ASGCT 2026,https://www.businesswire.com/news/home/20260520408301/en/Acuitas-Therapeutics-Highlights-In-Vivo-CAR-T-Cell-Engineering-and-Ionizable-Lipid-Quality-Attributes-at-the-2026-ASGCT-Annual-Meeting,Business Wire (company release),2026-05-20,,reported,T0,web search 2026-12-24
+P58,Tempest advances next-generation in vivo CAR-T pipeline,https://www.bioworld.com/articles/732675-tempest-advances-next-generation-in-vivo-car-t-pipeline,BioWorld,2026-07,,reported,T0,web search 2026-12-24
+P59,"Lipid nanoparticle market insights, competitive landscape and forecast to 2034",https://www.delveinsight.com/report-store/lipid-nanoparticle-market,DelveInsight,,,reported,T0,web search 2026-12-24
+P60,"Google Patents search listings: assignee, number, priority date and title of LNP lipid, formulation and targeting families",https://patents.google.com/,Google Patents,,2026-12-27,reported,T0,Google Patents search 2026-12-27 (record pages not opened)

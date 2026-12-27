@@ -1,0 +1,3 @@
+# Copy to denylist.txt (which git ignores) and list one client, prospect or partner name per line.
+# The check fails the build if any appears anywhere in the content. Names come from the
+# Customers & Prospects roster, which is confidential, so this list is never committed.

@@ -1,0 +1,9 @@
+id,title,summary
+1-component-design,Component design,"Designing and characterising the individual lipids: ionizable lipid (IL) design, synthesis, apparent pKa, PEG-lipids, helper lipids and sterols, data sets and the force fields that simulation needs."
+2-cargo,Cargo,"What the particle carries: mRNA, siRNA, self-amplifying RNA, antisense oligonucleotides, DNA and gene editors. Cargo changes the formulation and the modelling."
+3-assembly-and-characterisation,Assembly and characterisation,"How the components come together into a particle and how it is described: self-assembly, morphology, encapsulation, phase behaviour and the analysis toolkit."
+4-stability-and-quality,Stability and quality attributes,"Critical quality attributes and keeping the particle intact: size and polydispersity, surface charge, oxidation and adducts, pH stability and storage."
+5-targeting-and-delivery,Targeting and delivery,"Getting the cargo to the right cell: surface conjugation, tropism, target membranes, protein corona, endosomal escape and biodistribution."
+6-biology-and-safety,Biology and safety,"How cells and the body respond: transfection efficiency, immunogenicity and tolerability, pharmacokinetics."
+7-formulation-and-process,Formulation and process,"Choosing the formulation and making it: composition optimisation, the process steps simulated after assembly, microfluidic mixing, scale-up."
+8-regulation,Regulation,What regulators expect of a new lipid or a formulation change.
