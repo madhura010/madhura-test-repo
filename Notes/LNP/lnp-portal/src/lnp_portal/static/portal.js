@@ -16,8 +16,10 @@ function subs(p){
   link.after(ul);link.scrollIntoView({block:'nearest'});mark();
 }
 function mark(){
+  const atEnd=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
+  const pinned=atEnd&&spy.find(([h])=>'#'+h.id===decodeURIComponent(location.hash));
   let cur=null;for(const[h,a]of spy){if(h.getBoundingClientRect().top<top.offsetHeight+24)cur=a}
-  if(spy.length&&innerHeight+scrollY>=document.documentElement.scrollHeight-4&&location.hash.includes('--'))cur=(spy.find(([h])=>'#'+h.id===decodeURIComponent(location.hash))||[,cur])[1]
+  if(pinned)cur=pinned[1];
   spy.forEach(([,a])=>a===cur?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
 }
 function go(){
@@ -35,7 +37,8 @@ function go(){
 $('.nav-toggle').onclick=()=>toggle(!rail.classList.contains('open'));
 let tick=0;addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(()=>{tick=0;mark()})},{passive:true});
 addEventListener('resize',sizeRail);
-const index=pages.map(p=>({id:p.id,t:p.dataset.title,x:(p.dataset.title+' '+p.textContent).toLowerCase()}));
+const words=p=>{const c=p.cloneNode(true);c.querySelectorAll('script').forEach(s=>s.remove());return c.textContent};
+const index=pages.map(p=>({id:p.id,t:p.dataset.title,x:(p.dataset.title+' '+words(p)).toLowerCase()}));
 const hits=$('.hits');
 $('.search').oninput=e=>{
   const q=e.target.value.trim().toLowerCase();hits.replaceChildren();hits.hidden=q.length<2;if(q.length<2)return;

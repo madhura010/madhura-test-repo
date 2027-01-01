@@ -243,7 +243,10 @@ def test_shipped_market_map_renders_every_company_with_a_link() -> None:
     assert html_text.count("Relationships") >= 1
 
 
-def write_patents(content: Path, rows: str) -> None:
+def write_patents(content: Path, rows: str, marker: bool = True) -> None:
+    if marker:
+        page = content / "pages" / "patents.md"
+        page.write_text(page.read_text() + "\n<!-- patent-landscape -->\n", encoding="utf-8")
     folder = content / "patents"
     folder.mkdir()
     head = (
@@ -258,12 +261,38 @@ def test_patent_rows_need_a_known_category_read_level_and_claim(content: Path) -
         content,
         "A,Made up,Acme,US1B2,2020,Active,source,Does a thing,,,,,,,,,,\n"
         "B,Targeted and organ-selective LNPs,Acme,US1B2,2020,Active,guess,x,,,,,,,,,,\n",
+        marker=False,
     )
     messages = " | ".join(str(p) for p in check(load(content)))
+    assert "must contain <!-- patent-landscape -->" in messages
     assert "unknown category 'Made up'" in messages
     assert "unknown read level 'guess'" in messages
     assert "marked as read but records no claim" in messages
     assert "listed twice" in messages
+
+
+def test_patent_numbers_must_look_like_patent_numbers(content: Path) -> None:
+    write_patents(
+        content,
+        'A,Targeted and organ-selective LNPs,Acme,"x"" onmouseover=""y",2020,Active,title,x,,,,,,,,,,\n',
+    )
+    assert any("number must look like" in str(p) for p in check(load(content)))
+
+
+def test_a_csv_row_that_does_not_match_its_header_names_the_file_and_line(content: Path) -> None:
+    write_patents(content, "A,only,three\n")
+    with pytest.raises(ContentError, match=r"families.csv line 2"):
+        load(content)
+
+
+def test_every_patent_read_level_has_display_text_and_every_page_a_tab() -> None:
+    from lnp_portal.model import PATENT_READ
+    from lnp_portal.render import READ_LEVELS, tab_of
+
+    assert set(READ_LEVELS) == set(PATENT_READ)
+    assert tab_of("s-1.1") == "science" and tab_of("market-map") == "market"
+    with pytest.raises(ValueError, match="belongs to no tab"):
+        tab_of("mystery")
 
 
 def test_patent_holders_may_be_denied_names_but_other_pages_may_not(content: Path) -> None:

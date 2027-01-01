@@ -51,18 +51,24 @@ function step(){
   for(const n of nodes){if(drag===n)continue;n.x=Math.max(30,Math.min(W-30,n.x+n.vx*alpha));n.y=Math.max(24,Math.min(H-14,n.y+n.vy*alpha))}
   alpha*=.985;
 }
+// What is selected: a company or a relationship; everything else fades.
+function touches(e){return sel.kind==='deal'?sel.ref===e:e.s===sel.ref||e.t===sel.ref}
+function relevant(n){
+  if(sel.kind==='deal')return sel.ref.s===n||sel.ref.t===n;
+  return sel.ref===n||edges.some(e=>visible(e)&&((e.s===sel.ref&&e.t===n)||(e.t===sel.ref&&e.s===n)))
+}
 function paint(){
   for(const e of edges){
     const dx=e.t.x-e.s.x,dy=e.t.y-e.s.y,d=Math.sqrt(dx*dx+dy*dy)||1,rt=r(e.t)+2;
     e.el.setAttribute('x1',e.s.x);e.el.setAttribute('y1',e.s.y);e.el.setAttribute('x2',e.t.x-dx/d*rt);e.el.setAttribute('y2',e.t.y-dy/d*rt);
-    const hide=!visible(e),dim=(sel&&sel.s!==undefined?sel!==e:sel&&sel.id&&!(e.s===sel||e.t===sel))||(focusCat&&e.s.category!==focusCat&&e.t.category!==focusCat);
+    const hide=!visible(e),dim=(sel&&!touches(e))||(focusCat&&e.s.category!==focusCat&&e.t.category!==focusCat);
     e.el.style.display=hide?'none':'';e.el.setAttribute('opacity',dim?.08:.75);
   }
   for(const n of nodes){
     n.g.setAttribute('transform',`translate(${n.x},${n.y})`);
-    const dim=(focusCat&&n.category!==focusCat)||(sel&&sel.id&&sel!==n&&!edges.some(e=>visible(e)&&((e.s===sel&&e.t===n)||(e.t===sel&&e.s===n))))||(sel&&sel.s&&sel.s!==n&&sel.t!==n);
+    const dim=(focusCat&&n.category!==focusCat)||(sel&&!relevant(n));
     n.g.setAttribute('opacity',dim?.18:1);
-    n.t.style.display=(n.deg>=3||sel===n||!dim&&focusCat||W>700)?'':'none';
+    n.t.style.display=(n.deg>=3||sel?.ref===n||!dim&&focusCat||W>700)?'':'none';
   }
 }
 function tick(){step();paint();cancelAnimationFrame(raf);if(alpha>.02)raf=requestAnimationFrame(tick)}
@@ -75,13 +81,13 @@ function dealCard(e,from){
   c.append(row(TYPES[e.type].label+',',e.date||'date not read'),row('What:',e.asset));
   if(e.value)c.append(row('Value:',e.value));if(e.note)c.append(row('Note:',e.note));c.append(links(e.linkList));return c}
 function showCompany(n){
-  sel=n;paint();const p=$('#mm-panel');p.replaceChildren();
+  sel={kind:'company',ref:n};paint();const p=$('#mm-panel');p.replaceChildren();
   const h=document.createElement('h3');h.textContent=n.name;p.append(h,row('Category:',n.category),row('Stage:',n.stage),row('Where:',n.hq),(()=>{const d=document.createElement('p');d.textContent=n.note;return d})(),links(n.linkList));
   const rel=edges.filter(e=>e.s===n||e.t===n);
   const h4=document.createElement('h4');h4.textContent=`Relationships (${rel.length})`;p.append(h4);
   rel.forEach(e=>p.append(dealCard(e)));
 }
-function showDeal(e){sel=e;paint();const p=$('#mm-panel');p.replaceChildren();const h=document.createElement('h3');h.textContent='Relationship';p.append(h,dealCard(e))}
+function showDeal(e){sel={kind:'deal',ref:e};paint();const p=$('#mm-panel');p.replaceChildren();const h=document.createElement('h3');h.textContent='Relationship';p.append(h,dealCard(e))}
 function controls(){
   const f=$('#mm-filters');f.replaceChildren();
   for(const k in TYPES){const l=document.createElement('label');const i=document.createElement('input');i.type='checkbox';i.checked=true;

@@ -22,10 +22,10 @@ An independent LNP system-of-intelligence portal for BD, science and leadership,
 
 ## Evidence
 - Gates above were run on 2026-12-27. Layout checked in the browser at desktop and phone width.
-- `aganitha-preflight` was last run at wave 1, and no code review has covered the market-map, tab-layout or patent code. Both are needed before a commit.
+- Code review of the market-map, tab-layout and patent code was run 2027-01-01 and its findings fixed; 31 tests pass. Preflight was run after the fixes (see the conversation); the fixes are not yet pushed.
 
 ## Next action
-Madhura reviews the built file `dist/lnp-portal.html` and the design and vision edits. Then run `aganitha-code-review` and `aganitha-preflight`, and commit only on her yes.
+Madhura reviews the built file `dist/lnp-portal.html` and the design and vision edits. Then commit and push the review fixes (`bd-soi/lnp-portal/`), only on her yes.
 
 ## Blockers and risks
 - Google Patents blocked automated access on 2026-12-27 (bot detection). Do not work around it. Retry later and slowly, or use a patent database or an attorney's export, to read the 61 listed families and add the large holders' LNP filings (the first search found only three).

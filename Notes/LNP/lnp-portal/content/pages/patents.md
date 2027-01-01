@@ -5,6 +5,10 @@ kind: patents
 ---
 **Where to look, not an opinion.** Public records and public reports only, checked 2026-12-24. This page is not a freedom-to-operate opinion, which needs a patent attorney.
 
+**Design, formulation and targeted-LNP families, by what each patent is mainly for.** Each family is one row, shown by its lead document; other family members are listed only where they were read. The list is a sample, not a complete census. Whether a patent is enforceable, and whether it blocks a product, is a question for a patent attorney. Where a cell says "not read", the record's claims were not opened, so that column is unknown, not empty. Sources: the science lead's patent table [S8] and Google Patents search listings [P60].
+
+<!-- patent-landscape -->
+
 ## Records read at the source
 
 For each record the holder, dates and status are as Google Patents shows them. The expiry is Google's own estimate, not a legal conclusion. The claims were not read, so the summaries say what the record describes, not what is claimed.

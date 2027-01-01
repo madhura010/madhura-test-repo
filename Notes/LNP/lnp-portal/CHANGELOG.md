@@ -111,3 +111,11 @@ science lead can start correcting it.
 **Why:** Patent holders are public record and the owner wants to see who holds design and formulation IP, large players included.
 
 **Rejected:** Exempting every table (only the market map and patents are public-record landscapes); adding rows for large holders without a record (the search returned none).
+
+## 2027-01-01 — Code review fixes for the market map, tabs and patent landscape
+
+**What:** The patent landscape's intro and its citations `[S8, P60]` moved into `patents.md`, so the check covers them; an explicit `<!-- patent-landscape -->` marker places the tables, and the check fails if it is missing. Patent numbers are validated and URL-quoted. The tab list is the single source for the tab bar and rail, and an unmapped page raises instead of landing under home. A CSV row that does not match its header now names the file and line. Search no longer indexes the map's JSON. The market-map script selects by kind (company or relationship) instead of guessing from fields. README documents the two CSVs; the design doc's script size is corrected.
+
+**Why:** The review found a citation outside the checks, a fragile string split, a tab defined in three places and an unchecked number going into a link.
+
+**Rejected:** Splitting `marketmap.js` into layout and drawing files (105 lines does not justify it); keeping the read-level wording in the model (display text belongs in the renderer); a general front-matter-style markers system (one marker is enough).

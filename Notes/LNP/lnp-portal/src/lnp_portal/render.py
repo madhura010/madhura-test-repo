@@ -7,10 +7,11 @@ import json
 import re
 from pathlib import Path
 from typing import TYPE_CHECKING
+from urllib.parse import quote
 
 import markdown
 
-from lnp_portal.model import PATENT_CATEGORIES, PATENT_READ, STATUSES, split_links
+from lnp_portal.model import LANDSCAPE_MARKER, PATENT_CATEGORIES, STATUSES, split_links
 
 if TYPE_CHECKING:
     from lnp_portal.model import Item, PatentFamily, Portal, Source
@@ -48,12 +49,16 @@ TABS = (
 
 
 def tab_of(pid: str) -> str:
-    """The top-level tab a page belongs to; the overview belongs to none."""
+    """The tab a page belongs to; the overview belongs to none. Unknown pages raise."""
+    if pid == "home":
+        return "home"
     if pid == "science" or pid.startswith(("a-", "s-")):
         return "science"
-    if pid in {"market", "market-map"}:
+    if pid == "market-map":
         return "market"
-    return pid if pid in {"business", "patents", "sources"} else "home"
+    if pid in {tab for tab, _ in TABS}:
+        return pid
+    raise ValueError(f"page '{pid}' belongs to no tab: add it to tab_of")
 
 
 def section(pid: str, title: str, body: str, kicker: str = "") -> str:
@@ -204,14 +209,21 @@ def market_map_page(portal: Portal) -> str:
     return section("market-map", "Market map", intro + ui + tables, "Market")
 
 
+READ_LEVELS = {
+    "source": ("read", "Lead patent read in full: claim 1, examples and formulation tables"),
+    "claims": ("read", "Claims and formulation text read, not every example"),
+    "title": ("title only", "Title and listing only: claims not read"),
+}
+
+
 def patent_row(fam: PatentFamily) -> str:
-    link = f"https://patents.google.com/patent/{fam.number}/en"
+    link = f"https://patents.google.com/patent/{quote(fam.number)}/en"
     unread = '<span class="nr">not read</span>'
 
     def cell(text: str) -> str:
         return E(text) if text else unread
 
-    badge = {"source": "read", "claims": "read", "title": "title only"}[fam.read]
+    badge = READ_LEVELS[fam.read][0]
     lipid = f"<strong>{E(fam.lipid)}</strong>" if fam.lipid else unread
     detail = ""
     if fam.claim:
@@ -243,25 +255,17 @@ def patent_landscape(portal: Portal) -> str:
         "<th>Ligand</th><th>Cargo</th><th>Disease</th><th>Ionizable lipid</th>"
         "<th>Formulation</th></tr></thead>"
     )
-    read_note = "".join(f"<li><strong>{k}</strong>: {E(v)}.</li>" for k, v in PATENT_READ.items())
-    counts = {c: [f for f in portal.patents if f.category == c] for c in PATENT_CATEGORIES}
-    intro = (
-        "<p>Design, formulation and targeted-LNP patents across the companies, grouped by what each "
-        "patent is mainly for. Each family is one row, shown by its lead document; other family "
-        "members are listed only where they were read. The list is a sample, not a complete "
-        "census. Whether a patent is enforceable, and whether it blocks a product, is a question "
-        "for a patent attorney.</p>"
-        f"<ul>{read_note}</ul>"
-        '<p>Where a cell says <span class="nr">not read</span>, the record\'s claims were not '
-        "opened, so that column is unknown, not empty. [S8, P60]</p>"
+    read_note = "".join(
+        f"<li><strong>{level}</strong>: {E(text)}.</li>" for level, (_, text) in READ_LEVELS.items()
     )
+    counts = {c: [f for f in portal.patents if f.category == c] for c in PATENT_CATEGORIES}
     body = ""
     for category, fams in counts.items():
         if not fams:
             continue
         rows = "".join(patent_row(f) for f in fams)
         body += f'<h2>{E(category)} ({len(fams)})</h2><table class="pat">{head}<tbody>{rows}</tbody></table>'
-    return f'<div class="md patents-landscape">{cite_links(intro)}</div>{body}'
+    return f"<ul>{read_note}</ul>{body}"
 
 
 def source_note(source: Source) -> str:
@@ -335,18 +339,14 @@ def rail(portal: Portal) -> str:
     home = '<a href="#home">Overview</a><p class="grp">Tabs</p>' + "".join(
         f'<a href="#{pid}">{E(label)}</a>' for pid, label in TABS
     )
-    return (
-        group("home", home)
-        + group("science", science)
-        + group(
-            "market",
-            f'<a href="#market">{E(portal.pages["market"].title)}</a>'
-            '<a href="#market-map">Market map: players and deals</a>',
-        )
-        + group("business", f'<a href="#business">{E(portal.pages["business"].title)}</a>')
-        + group("patents", f'<a href="#patents">{E(portal.pages["patents"].title)}</a>')
-        + group("sources", '<a href="#sources">Sources</a>')
-    )
+    own_page = {
+        tab: f'<a href="#{tab}">{E(portal.pages[tab].title)}</a>'
+        for tab in ("market", "business", "patents")
+    }
+    own_page["market"] += '<a href="#market-map">Market map: players and deals</a>'
+    own_page["sources"] = '<a href="#sources">Sources</a>'
+    own_page["science"] = science
+    return group("home", home) + "".join(group(tab, own_page[tab]) for tab, _ in TABS)
 
 
 def badge_dot(status: str) -> str:
@@ -374,8 +374,7 @@ def render(portal: Portal, built_on: str) -> str:
         page = portal.pages[pid]
         body = cite_links(md(page.body))
         if pid == "patents" and portal.patents:
-            lead, sep, rest = body.partition("<h2")
-            body = f"{lead}{patent_landscape(portal)}{sep}{rest}"
+            body = body.replace(LANDSCAPE_MARKER, patent_landscape(portal))
         pages.append(
             section(
                 pid,

@@ -31,11 +31,9 @@ PATENT_CATEGORIES = (
     "Composition, formulation and stability",
     "Targeted and organ-selective LNPs",
 )
-PATENT_READ = {
-    "source": "Lead patent read in full: claim 1, examples and formulation tables",
-    "claims": "Claims and formulation text read, not every example",
-    "title": "Title and listing only: claims not read",
-}
+PATENT_READ = ("source", "claims", "title")
+LANDSCAPE_MARKER = "<!-- patent-landscape -->"
+PATENT_NUMBER = re.compile(r"[A-Z]{2}\d+[A-Z]\d?")
 
 
 class ContentError(Exception):
@@ -174,7 +172,15 @@ def read_rows(path: Path, cls: type) -> tuple:
     if not path.exists():
         return ()
     with path.open(newline="", encoding="utf-8") as f:
-        return tuple(cls(**row) for row in csv.DictReader(f))
+        reader = csv.DictReader(f)
+        rows = []
+        for row in reader:
+            if None in row or None in row.values():
+                raise ContentError(
+                    f"{path} line {reader.line_num}: columns do not match the header"
+                )
+            rows.append(cls(**row))
+        return tuple(rows)
 
 
 def split_links(links: str) -> list[tuple[str, str]]:

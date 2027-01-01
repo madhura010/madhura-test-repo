@@ -6,7 +6,9 @@ from dataclasses import dataclass
 from typing import TYPE_CHECKING
 
 from lnp_portal.model import (
+    LANDSCAPE_MARKER,
     PATENT_CATEGORIES,
+    PATENT_NUMBER,
     PATENT_READ,
     REQUIRED_PAGES,
     STATUSES,
@@ -126,6 +128,11 @@ def check_patents(portal: Portal) -> list[Problem]:
 
     Each family needs a known category and read level and a number to look it up by."""
     problems: list[Problem] = []
+    page = portal.pages.get("patents")
+    if portal.patents and page is not None and LANDSCAPE_MARKER not in page.body:
+        problems.append(
+            Problem("patents", f"page must contain {LANDSCAPE_MARKER} to place the landscape")
+        )
     ids = [f.id for f in portal.patents]
     for dup in {i for i in ids if ids.count(i) > 1}:
         problems.append(Problem(f"patent {dup}", "duplicate id"))
@@ -138,8 +145,10 @@ def check_patents(portal: Portal) -> list[Problem]:
             problems.append(Problem(where, f"unknown category '{fam.category}'"))
         if fam.read not in PATENT_READ:
             problems.append(Problem(where, f"unknown read level '{fam.read}'"))
-        if not fam.number or not fam.assignee:
-            problems.append(Problem(where, "needs an assignee and a number"))
+        if not PATENT_NUMBER.fullmatch(fam.number):
+            problems.append(Problem(where, "number must look like US10920246B2 or WO2024119279A1"))
+        if not fam.assignee:
+            problems.append(Problem(where, "needs an assignee"))
         if fam.read != "title" and not fam.claim:
             problems.append(Problem(where, "marked as read but records no claim"))
     return problems

@@ -147,7 +147,7 @@ changes.
 - **Options:** A, a charting or graph library: less code, a dependency inside a single file. B, a
   table of deals only: no network. C, a small force-directed SVG graph written for this page.
 - **Chose:** C. Nodes sized by number of relationships, edges coloured by type, click for detail.
-- **Consequences:** about 200 lines of script to maintain. Only LNP delivery deals count; lentiviral,
+- **Consequences:** about 100 lines of script to maintain. Only LNP delivery deals count; lentiviral,
   GalNAc-siRNA and oligonucleotide-manufacturing deals are excluded, with the exclusions stated.
 
 ### Top tabs with a contextual left rail

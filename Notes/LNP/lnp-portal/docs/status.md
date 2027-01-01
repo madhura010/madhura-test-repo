@@ -50,6 +50,8 @@ Market, Patents and Business are written from public sources only, 22 new rows i
 
 ## Next
 
+Code review of the market-map, tab and patent code: done 2027-01-01, findings fixed, not yet pushed.
+
 0. Madhura is reviewing the Market, Patents and Business pages (decided 2026-12-25). A patent attorney should still look before anyone relies on Patents.
 1. **Wave 2: science depth**, starting with component design and stability and quality attributes. Read
    the public papers at the source and move them from `reported` to `primary`.
